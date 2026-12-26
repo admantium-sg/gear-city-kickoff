@@ -1,0 +1,4 @@
+gate: local
+git.repo: github.com/admantium-sg/gear-city-kickoff
+test_scripts:
+  - scripts/test.sh
