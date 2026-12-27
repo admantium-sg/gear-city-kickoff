@@ -2,8 +2,8 @@
 # The checks of the repository: the README of the challenge has to be there and
 # every local file it names has to exist, and every page of the repository has
 # to parse and every local file it names has to exist. A repository without a
-# page has nothing to parse — the gate is green.
-# The gate of the repository is this script.
+# page has nothing to parse — the ci-gate is green.
+# The ci-gate of the repository is this script.
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
